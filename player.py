@@ -109,7 +109,7 @@ class Player:
             return False
         
         #Destroy the other item
-        self.__weapons = filter(lambda curr: not (curr.name == other.name and curr.identifier == other.identifier) , self.__weapons)
+        self.__weapons = list(filter(lambda curr: not (curr.name == other.name and curr.identifier == other.identifier) , self.__weapons))
         #I'm using functional lingo just because it's less work. I am aware that it creates a new data structure.
 
         #Advance the current one
